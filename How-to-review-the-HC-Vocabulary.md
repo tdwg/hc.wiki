@@ -1,5 +1,3 @@
-# How to review the HC Vocabulary
-
 This page describes how we will proceed within the Task Group for the review of the HC terms. We will work using the latest HC_terms vocabulary file, which can be found in the [vocabulary](https://github.com/tdwg/hc/tree/main/vocabulary) folder.
 
 ### Table of Contents
