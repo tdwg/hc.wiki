@@ -49,7 +49,7 @@ The csv has a series of columns, each described as follows:
 
 `tdwgutility_abcdEquivalence`: indicates equivalences with the ABCD standard – dismiss this column for now.
 
-`tdwgutility_organizedInClass`: class in which terms are organized. We have not defined new classes (yet, but see ISSUE), so for the moment these are loose matches to existing DwC classes.
+`tdwgutility_organizedInClass`: class in which terms are organized. We have not defined new classes (yet, but see [this ISSUE](https://github.com/tdwg/hc/issues/16)), so for the moment these are loose matches to existing DwC classes.
 
 `tdwgutility_decision`: indicates decision taken by the TDWG Executive – dismiss this column for now.
 
