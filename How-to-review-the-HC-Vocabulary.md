@@ -14,6 +14,8 @@ The csv has a series of columns, each described as follows:
 
 **Background columns**: intended to provide context for discussions.
 
+`category`: general categorization of the terms, meant only for working purposes. Categories may later be defined as 'classes' or be used loosely in the vocabulary quick reference guide to group terms.
+
 `original_HC_label`: term labels as originally given in Humboldt Core paper.
 
 `original_HC_definition`: term definitions as originally given in Humboldt Core paper.
