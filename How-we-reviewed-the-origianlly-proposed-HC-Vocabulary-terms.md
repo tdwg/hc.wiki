@@ -1,4 +1,4 @@
-This page describes how we proceeded within the Task Group for the review of the HC terms. We worked using the latest HC_terms vocabulary file, which can be found in the [vocabulary](https://github.com/tdwg/hc/tree/main/vocabulary) folder.
+This page describes how we proceeded within the Task Group for the review of the HC terms. We worked using the latest HC_terms vocabulary file, which can be found in the [vocabulary](https://github.com/tdwg/hc/tree/main/vocabulary/old) folder.
 
 ### Table of Contents
 1. [Understanding the csv vocabulary file](#Understanding-vocab-file)
