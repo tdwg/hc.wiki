@@ -1,4 +1,4 @@
-This page describes how we will proceed within the Task Group for the review of the HC terms. We will work using the latest HC_terms vocabulary file, which can be found in the [vocabulary](https://github.com/tdwg/hc/tree/main/vocabulary) folder.
+This page describes how we proceeded within the Task Group for the review of the HC terms. We worked using the latest HC_terms vocabulary file, which can be found in the [vocabulary](https://github.com/tdwg/hc/tree/main/vocabulary) folder.
 
 ### Table of Contents
 1. [Understanding the csv vocabulary file](#Understanding-vocab-file)
@@ -8,7 +8,7 @@ This page describes how we will proceed within the Task Group for the review of 
 
 ## :mushroom: Understanding the csv vocabulary file <a name="Understanding-vocab-file"></a>
 
-This file is _provisional_. It includes both the elements that will be required to formalize HC as an extension and other elements to aid in discussions. The final version of the file will only keep entries for the terms that will be included in the Humboldt extension (i.e., no DwC terms that are in the Event Core, no EML terms, no deprecated terms), and only the columns under the two last categories (see below).
+This file was _provisional_. It included both the elements that would be required to formalize HC as an extension and other elements to aid in discussions. The final version of the file only keeps entries for the terms included in the Humboldt extension (i.e., no DwC terms that are in the Event Core, no EML terms, no deprecated terms), and only the columns under the two last categories (see below).
 
 The csv has a series of columns, each described as follows:
 
@@ -59,7 +59,8 @@ The csv has a series of columns, each described as follows:
 
 <br>
 
-## :mushroom: What should I do with the vocabulary file? <a name="What-to-do-with-vocab-file"></a>
+## :mushroom: What should I do with the vocabulary file? <a name="What-to-do-with-vocab-file"></a> 
+### :loudspeaker: NOTHING RIGHT NOW! We are at the testing phase
 
 
 1. Look at it (crying allowed...)
